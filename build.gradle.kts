@@ -27,8 +27,8 @@ dependencies {
     implementation("com.google.api-client:google-api-client:2.2.0")
     implementation("com.google.oauth-client:google-oauth-client-jetty:1.34.1")
     implementation("com.google.apis:google-api-services-youtube:v3-rev20230816-2.0.0")
-    implementation("com.aallam.openai:openai-client:4.0.1")
-    runtimeOnly("io.ktor:ktor-client-okhttp:2.3.2")
+    implementation("com.aallam.openai:openai-client:3.8.0")
+    runtimeOnly("io.ktor:ktor-client-okhttp:2.3.8")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("io.mockk:mockk:1.13.10")
 }
