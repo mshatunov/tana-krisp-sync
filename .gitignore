@@ -1,0 +1,22 @@
+# Gradle
+.gradle
+/build/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Mac
+.DS_Store
+
+# Log files
+*.log
+
+# Credentials
+.credentials/
+stored_credentials
+local.properties
+client_secrets.json
